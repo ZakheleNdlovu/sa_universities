@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>South African Universities Explorer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="style.css" rel="stylesheet">
+
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1>South African Universities</h1>
+            <p class="subtitle">Discover higher education opportunities across South Africa</p>
+
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="Search universities...">
+                <button id="search-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="controls">
+            <button class="filter-btn active" data-filter="all">All Universities</button>
+            <button class="filter-btn" data-filter="public">Public</button>
+            <button class="filter-btn" data-filter="private">Private</button>
+            <button class="filter-btn" data-filter="eastern-cape">Eastern Cape</button>
+            <button class="filter-btn" data-filter="western-cape">Western Cape</button>
+            <button class="filter-btn" data-filter="gauteng">Gauteng</button>
+        </div>
+
+        <div class="university-count">Showing <span id="count">0</span> universities</div>
+
+        <div id="loading" class="loading">
+            <i class="fas fa-spinner fa-spin"></i> Loading universities...
+        </div>
+
+        <div id="university-grid" class="university-grid"></div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <h3>South African Universities Explorer</h3>
+                <p>Discover the diverse higher education landscape of South Africa</p>
+
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+
+                <p>Data provided by <a href="http://universities.hipolabs.com/" style="color: var(--accent);">Hipo Labs
+                        University API</a></p>
+                <p>&copy; 2023 South African Universities Explorer. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#" class="to-top" id="to-top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script src="script.js">
+
+    </script>
+</body>
+
+</html>
